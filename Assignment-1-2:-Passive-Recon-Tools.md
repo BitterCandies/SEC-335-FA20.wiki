@@ -1,4 +1,4 @@
-### I used the following command to get results from uvm.edu:
+### I used the following command to get [theHarvester](https://tools.kali.org/information-gathering/theharvester) results from uvm.edu:
 
 `theHarvester -d www.uvm.edu -l 500 -b google`
 
@@ -10,7 +10,7 @@
 
 `-b` specifies what search engine to use (google).
 
-### For metagoofil/exiftool, I used:
+### For [metagoofil](https://docs.google.com/document/d/1ZhBH4y1cyMzOd78b9IXTZKwgApyZlaCrDHHsC3xUYgE/edit?usp=sharing)/exiftool, I used:
 
 `sudo metagoofil -d www.uvm.edu -t pdf -l 10 -e 60 -o metagoo_out/`
 
@@ -26,7 +26,7 @@
 
 `-o` points to which directory to save the files into, in this case `metagoo_out/`
 
-### For dnsrecon:
+### For [dnsrecon](https://pentestlab.blog/2012/11/13/dns-reconnaissance-dnsrecon/):
 
 `dnsrecon -d www.uvm.edu -t goo -w`
 
@@ -40,7 +40,7 @@
 
 I also used `-t axfr` in a separate command to try a zone transfer. `axfr` Tests the name servers for Zone Transfer and then may even attempt to Zone Transfer.
 
-**For Netcraft I simply put in **https://www.uvm.edu**. The results can be found [here](https://docs.google.com/document/d/17-dJvyeofKOqpi6p84RFe-XKmv5Jo1rLW13KIZNaXuU/edit?usp=sharing).**
+**For [Netcraft](https://www.netcraft.com/) I simply put in **https://www.uvm.edu**. The results can be found [here](https://docs.google.com/document/d/17-dJvyeofKOqpi6p84RFe-XKmv5Jo1rLW13KIZNaXuU/edit?usp=sharing).**
 
 ### Troubleshooting:
 
